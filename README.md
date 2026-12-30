@@ -27,3 +27,4 @@
 
 - 本地路径：D:\git练习\my-first-repo
 - 远程仓库：https://github.com/Ahenyang/my-first-repo
+这一行是我在 GitHub 网页上直接写的。
