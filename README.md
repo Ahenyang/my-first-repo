@@ -27,4 +27,11 @@
 
 - 本地路径：D:\git练习\my-first-repo
 - 远程仓库：https://github.com/Ahenyang/my-first-repo
+
+## 网页上改的一行
+
 这一行是我在 GitHub 网页上直接写的。
+
+## 分支练习
+
+这一行是在 practice 分支上写的，等下要合并回 main。
